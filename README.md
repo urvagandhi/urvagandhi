@@ -255,8 +255,8 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 <p align="center">
   <a href="https://github.com/urvagandhi">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=urvagandhi&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=urvagandhi&layout=compact&langs_count=8&theme=algolia&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"/>
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=urvagandhi&theme=radical"/>
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=urvagandhi&theme=radical"/>
   </a>
 </p>
 
@@ -268,7 +268,7 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 <p align="center">
   <a href="https://github.com/urvagandhi">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=urvagandhi&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&area=true&area_color=F85D7F&hide_border=true&custom_title=📈%20Contribution%20Graph" width="98%"/>
+    <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=urvagandhi&theme=radical"/>
   </a>
 </p>
 
