@@ -1,27 +1,36 @@
+<!-- ======================================================================= -->
+<!-- HEADER BANNER                                                           -->
+<!-- ======================================================================= -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Urva%20Gandhi&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Java-Focused%20Full-Stack%20Developer%20%7C%20Applied%20AI%20%7C%20Open%20Source&descSize=18&descAlignY=52"/>
 </div>
 
+<!-- ======================================================================= -->
+<!-- TYPING INTRO, SOCIAL LINKS & PROFILE VIEWS                              -->
+<!-- ======================================================================= -->
 <div align="center">
-  
+
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=100&lines=Open+Source+Contributor+(Apache+Fineract+%26+MozarkAI);Building+Production+Systems+%26+Client+Software;3x+Hackathon+Winner+%7C+350%2B+LeetCode)](https://git.io/typing-svg)
 
   <br/>
-  
+
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/urva-gandhi)
   [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139)](https://urvagandhi-portfolio.vercel.app/)
   [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:urvagandhi24@gmail.com)
   [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/urva_gandhi)
   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/urva_gandhi)
-  
+
   <br/>
-  
+
   <img src="https://komarev.com/ghpvc/?username=urvagandhi&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 ---
 
+<!-- ======================================================================= -->
+<!-- ABOUT ME                                                                -->
+<!-- ======================================================================= -->
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"> &nbsp;About Me
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
@@ -50,11 +59,15 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- OPEN SOURCE & CLIENT DELIVERY                                           -->
+<!-- ======================================================================= -->
 ## 🌐 Open Source & Client Delivery
 
 <div align="center">
   <table>
     <tr>
+      <!-- Apache Fineract -->
       <td align="center" width="33%">
         <h3>🏦 Apache Fineract</h3>
         <p><em>Enterprise Core Banking (6 Merged PRs)</em></p>
@@ -65,6 +78,7 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
           </a>
         </p>
       </td>
+      <!-- MozarkAI Optics Framework -->
       <td align="center" width="33%">
         <h3>🔬 MozarkAI Optics Framework</h3>
         <p><em>Test Automation SDK (Merged PR #1588)</em></p>
@@ -75,6 +89,7 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
           </a>
         </p>
       </td>
+      <!-- MyMediVault -->
       <td align="center" width="33%">
         <h3>🏥 MyMediVault</h3>
         <p><em>Live Multi-Tenant Client Software</em></p>
@@ -91,11 +106,16 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- FEATURED PROJECTS                                                       -->
+<!-- ======================================================================= -->
 ## 🚀 Featured Projects
 
 <div align="center">
   <table>
+    <!-- Row 1: CoinTrack & Agent Paperpal -->
     <tr>
+      <!-- Project 1: CoinTrack -->
       <td align="center" width="50%">
         <h3>💰 CoinTrack</h3>
         <p><em>Multi-Broker Portfolio Analytics Platform</em></p>
@@ -116,6 +136,7 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
           </a>
         </p>
       </td>
+      <!-- Project 2: Agent Paperpal -->
       <td align="center" width="50%">
         <h3>📝 Agent Paperpal</h3>
         <p><em>Track Runner-Up — HACKaMINeD '26 (400+ teams)</em></p>
@@ -136,7 +157,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
         </p>
       </td>
     </tr>
+    <!-- Row 2: FleetFlow & RWEsearch Healthcare -->
     <tr>
+      <!-- Project 3: FleetFlow -->
       <td align="center" width="50%">
         <h3>🚚 FleetFlow</h3>
         <p><em>2nd Runner-Up — Odoo × Gujarat Vidyapith '26</em></p>
@@ -157,6 +180,7 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
           </a>
         </p>
       </td>
+      <!-- Project 4: RWEsearch Healthcare -->
       <td align="center" width="50%">
         <h3>🏥 RWEsearch Healthcare</h3>
         <p><em>1st Place — Health AI Hackathon 2025 (140+ teams)</em></p>
@@ -175,7 +199,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
         </p>
       </td>
     </tr>
+    <!-- Row 3: CodeGuardian -->
     <tr>
+      <!-- Project 5: CodeGuardian -->
       <td align="center" colspan="2">
         <h3>🛡️ CodeGuardian</h3>
         <p><em>AI Code Vulnerability Detection System</em></p>
@@ -198,59 +224,71 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- TECH STACK                                                              -->
+<!-- ======================================================================= -->
 ## 💻 Tech Stack
 
 <div align="center">
-  
-### 🧠 Languages
-  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-### ⚙️ Backend & APIs
-  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+  <!-- Languages -->
+  <h3>🧠 Languages</h3>
 
-### 🎨 Frontend & UI
-  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+  ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-### 🗄️ Databases
-  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+  <!-- Backend & APIs -->
+  <h3>⚙️ Backend & APIs</h3>
 
-### 🤖 AI & Machine Learning
-  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+  ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+  ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+  ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-### ☁️ DevOps & Tools
-  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+  <!-- Frontend & UI -->
+  <h3>🎨 Frontend & UI</h3>
+
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+  ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+  <!-- Databases -->
+  <h3>🗄️ Databases</h3>
+
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+  <!-- AI & Machine Learning -->
+  <h3>🤖 AI & Machine Learning</h3>
+
+  ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+  ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+  ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+  ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+  ![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
+  ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+  ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+  <!-- DevOps & Tools -->
+  <h3>☁️ DevOps & Tools</h3>
+
+  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+  ![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+  ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+  ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
 ---
 
+<!-- ======================================================================= -->
+<!-- GITHUB ANALYTICS                                                        -->
+<!-- ======================================================================= -->
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="28"> &nbsp;GitHub Analytics
 
 <p align="center">
@@ -274,6 +312,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- LEETCODE JOURNEY                                                        -->
+<!-- ======================================================================= -->
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> &nbsp;LeetCode Journey
 
 <div align="center">
@@ -284,6 +325,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- CORE STRENGTHS                                                          -->
+<!-- ======================================================================= -->
 ## ⭐ What I Bring to the Table
 
 <div align="center">
@@ -315,10 +359,13 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 ---
 
+<!-- ======================================================================= -->
+<!-- DEV WISDOM & CONTACT CTA                                                -->
+<!-- ======================================================================= -->
 <div align="center">
-  
+
 ### 💭 Dev Wisdom of the Day
-  
+
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true)
 
 </div>
@@ -326,9 +373,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 ---
 
 <div align="center">
-  
+
 ### <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Let's Build Something Real Together!
-  
+
 <a href="mailto:urvagandhi24@gmail.com">
   <img src="https://img.shields.io/badge/Drop_a_Message-6C63FF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -338,6 +385,9 @@ I'm a final-year Computer Science undergraduate at **Nirma University** (**CGPA:
 
 </div>
 
+<!-- ======================================================================= -->
+<!-- FOOTER                                                                  -->
+<!-- ======================================================================= -->
 <br/>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
